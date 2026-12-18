@@ -1,0 +1,58 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <SolidColorBrush x:Key="BackgroundBrush" Color="#00000000"/>
+    <SolidColorBrush x:Key="HeaderBrush" Color="#292a2c"/>
+    <SolidColorBrush x:Key="PanelBrush" Color="#00000000"/>
+
+    <SolidColorBrush x:Key="ButtonBrush" Color="#292a2c"/>
+
+    <LinearGradientBrush x:Key="CalculatorButtonBrush" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#36383C" Offset="0"/>
+        <GradientStop Color="#232427" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="CalculatorButtonHoverBrush" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#404247" Offset="0"/>
+        <GradientStop Color="#2B2C30" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="OperatorButtonBrush" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#FFC56E39" Offset="0"/>
+        <GradientStop Color="#FF92461E" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="OperatorButtonHoverBrush" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#FFDA8049" Offset="0"/>
+        <GradientStop Color="#FFA85429" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="EqualsButtonBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#FFFFAE5C" Offset="0"/>
+        <GradientStop Color="#FFE9742A" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="EqualsButtonHoverBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#FFFFC283" Offset="0"/>
+        <GradientStop Color="#FFF58A3F" Offset="1"/>
+    </LinearGradientBrush>
+    <DropShadowEffect x:Key="EqualsGlowEffect" Color="#F08A3C"
+                      BlurRadius="18" ShadowDepth="0" Opacity="0.55"/>
+
+    <LinearGradientBrush x:Key="HeaderButtonBrush" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#323336" Offset="0"/>
+        <GradientStop Color="#242527" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="HeaderButtonHoverBrush" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#27282A" Offset="0"/>
+        <GradientStop Color="#1B1C1D" Offset="1"/>
+    </LinearGradientBrush>
+
+    <SolidColorBrush x:Key="AccentBrush" Color="#FFFFFFFF"/>
+    <SolidColorBrush x:Key="EqualTextBrush" Color="#FFFFFFFF"/>
+    <SolidColorBrush x:Key="EqualsTextBrush" Color="#FFFFFFFF"/>
+
+    <SolidColorBrush x:Key="TextBrush" Color="#FFFFFFFF"/>
+    <SolidColorBrush x:Key="SecondaryBrush" Color="#FFB0B5C0"/>
+
+    <SolidColorBrush x:Key="BorderBrush" Color="#45FFFFFF"/>
+
+</ResourceDictionary>

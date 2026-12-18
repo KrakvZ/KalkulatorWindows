@@ -1,0 +1,48 @@
+KALKULATOR - OPIS PROGRAMU
+
+DZIAŁANIA
++   dodawanie
+−   odejmowanie
+×   mnożenie
+÷   dzielenie
+%   procent
+=   wynik
+
+Działania wykonywane są po kolei, bez kolejności matematycznej:
+2 + 3 × 4 = 20
+
+PROCENTY
+200 + 10 % =   daje 220
+200 − 10 % =   daje 180
+200 × 10 % =   daje 20
+200 ÷ 10 % =   daje 2000
+
+POZOSTAŁE KLAWISZE
+AC   czyści kalkulator
+±    zmienia znak liczby
+⌫    usuwa ostatni znak
+.    separator dziesiętny
+
+KLAWIATURA
+0-9, +, -, *, /, %    cyfry i działania
+. lub ,               separator dziesiętny
+Enter lub =           wynik
+Backspace             usuwa ostatni znak
+Esc lub Delete        czyści kalkulator
+F9                    zmienia znak
+
+GÓRNY PASEK
+?     otwiera ten plik
+PL/EN zmienia język
+☼/☾   zmienia motyw
+—     minimalizuje okno
+□     maksymalizuje okno
+×     zamyka program
+
+Okno można przesuwać, przeciągając puste miejsce na pasku.
+Dwuklik w to miejsce maksymalizuje okno.
+
+WYŚWIETLACZ
+Długie liczby są automatycznie zmniejszane.
+Przy dzieleniu przez zero lub zbyt dużej liczbie pojawia się "Błąd".
+Można wpisać maksymalnie 16 znaków.
