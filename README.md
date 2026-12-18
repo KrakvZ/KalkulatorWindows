@@ -16,7 +16,7 @@ Nowoczesny kalkulator desktopowy stworzony w technologii C# i WPF.
 - [Wyświetlacz](#wyświetlacz)
 - [Technologie i narzędzia](#technologie-i-narzędzia)
 - [Struktura projektu](#struktura-projektu)
-- [Credits](#credits)
+- [Autorzy](#Autorzy)
 
 ## O projekcie
 
