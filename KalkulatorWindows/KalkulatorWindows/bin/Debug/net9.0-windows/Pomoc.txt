@@ -1,0 +1,149 @@
+KALKULATOR - OPIS PROGRAMU
+
+DZIAŁANIA
++   dodawanie
+−   odejmowanie
+×   mnożenie
+÷   dzielenie
+%   procent
+=   wynik
+
+Działania wykonywane są po kolei, bez kolejności matematycznej:
+2 + 3 × 4 = 20
+
+PROCENTY
+200 + 10 % =   daje 220
+200 − 10 % =   daje 180
+200 × 10 % =   daje 20
+200 ÷ 10 % =   daje 2000
+
+POZOSTAŁE KLAWISZE
+AC   czyści kalkulator
+±    zmienia znak liczby
+⌫    usuwa ostatni znak
+.    separator dziesiętny
+
+KLAWIATURA
+0-9, +, -, *, /, %    cyfry i działania
+. lub ,               separator dziesiętny
+Enter lub =           wynik
+Backspace             usuwa ostatni znak
+Esc lub Delete        czyści kalkulator (Esc najpierw zamyka historię)
+F9                    zmienia znak
+Ctrl+C                kopiuje wynik do schowka
+Ctrl+V                wkleja liczbę ze schowka
+Ctrl+H                otwiera i zamyka historię
+
+HISTORIA
+Każde obliczenie zapisuje się w historii (do 50 ostatnich wpisów).
+Panel historii wysuwa się po kliknięciu ↺ lub po naciśnięciu Ctrl+H.
+Kliknięcie wpisu przywraca jego wynik na wyświetlacz i zamyka panel.
+Przycisk "Wyczyść" usuwa całą historię.
+
+SCHOWEK
+Ctrl+C kopiuje liczbę z wyświetlacza.
+Ctrl+V wkleja liczbę ze schowka, np. 1,5 lub 1 000.
+Jeśli schowek nie zawiera liczby, wklejanie jest ignorowane.
+
+PODGLĄD WYNIKU
+Po wpisaniu działania i drugiej liczby nad wynikiem pojawia się
+podgląd, np. "= 8", jeszcze przed naciśnięciem =.
+
+DŹWIĘKI
+Naciśnięcie klawisza (myszą lub klawiaturą) odtwarza krótki dźwięk.
+Cyfry, działania, = i pozostałe klawisze mają różne dźwięki.
+Dźwięki można wyłączyć i włączyć przyciskiem 🔊/🔇 na górnym pasku.
+
+GÓRNY PASEK
+?     otwiera ten plik
+↺     otwiera i zamyka historię
+🔊/🔇  włącza i wyłącza dźwięki
+PL/EN zmienia język
+☼/☾   zmienia motyw
+—     minimalizuje okno
+□     maksymalizuje okno
+×     zamyka program
+
+Okno można przesuwać, przeciągając puste miejsce na pasku.
+Dwuklik w to miejsce maksymalizuje okno.
+
+WYŚWIETLACZ
+Długie liczby są automatycznie zmniejszane.
+Przy dzieleniu przez zero lub zbyt dużej liczbie pojawia się "Błąd".
+Można wpisać maksymalnie 16 znaków.
+
+----------------------------------------
+
+CALCULATOR - PROGRAM DESCRIPTION
+
+OPERATIONS
++   addition
+−   subtraction
+×   multiplication
+÷   division
+%   percent
+=   result
+
+Operations are performed in the order entered, without operator precedence:
+2 + 3 × 4 = 20
+
+PERCENTAGES
+200 + 10 % =   gives 220
+200 − 10 % =   gives 180
+200 × 10 % =   gives 20
+200 ÷ 10 % =   gives 2000
+
+OTHER KEYS
+AC   clears the calculator
+±    changes the sign of the number
+⌫    deletes the last character
+.    decimal separator
+
+KEYBOARD
+0-9, +, -, *, /, %    digits and operations
+. or ,                decimal separator
+Enter or =            result
+Backspace             deletes the last character
+Esc or Delete         clears the calculator (Esc closes the history first)
+F9                    changes the sign
+Ctrl+C                copies the result to the clipboard
+Ctrl+V                pastes a number from the clipboard
+Ctrl+H                opens and closes the history
+
+HISTORY
+Every calculation is saved in the history (up to the last 50 entries).
+The history panel slides out after clicking ↺ or pressing Ctrl+H.
+Clicking an entry restores its result to the display and closes the panel.
+The "Clear" button removes the whole history.
+
+CLIPBOARD
+Ctrl+C copies the number from the display.
+Ctrl+V pastes a number from the clipboard, e.g. 1,5 or 1 000.
+If the clipboard does not contain a number, pasting is ignored.
+
+LIVE PREVIEW
+After entering an operation and a second number, a preview such as "= 8"
+appears above the result, before you press =.
+
+SOUNDS
+Pressing a key (with the mouse or the keyboard) plays a short sound.
+Digits, operations, = and the other keys have different sounds.
+Sounds can be turned on and off with the 🔊/🔇 button on the top bar.
+
+TOP BAR
+?     opens this file
+↺     opens and closes the history
+🔊/🔇  turns sounds on and off
+PL/EN changes the language
+☼/☾   changes the theme
+—     minimizes the window
+□     maximizes the window
+×     closes the program
+
+The window can be moved by dragging an empty area of the top bar.
+Double-clicking that area maximizes the window.
+
+DISPLAY
+Long numbers are scaled down automatically.
+Dividing by zero or exceeding the number range shows "Error".
+You can type up to 16 characters.
