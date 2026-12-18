@@ -240,9 +240,50 @@ KalkulatorWindows/
 - **Pomoc.txt** — instrukcja obsługi programu.
 - **README.md** — dokumentacja projektu.
 
-## Autorzy
 
-## Credits
+## Pobieranie i uruchamianie aplikacji
+
+Projekt nie udostępnia gotowych instalatorów ani wydań Release. Aby skorzystać z kalkulatora, należy pobrać kod źródłowy z repozytorium GitHub i uruchomić go lokalnie.
+
+### 1. Pobranie projektu
+
+1. Otwórz stronę repozytorium projektu na GitHubie.
+2. Kliknij zielony przycisk **Code**.
+3. Wybierz opcję **Download ZIP**.
+4. Poczekaj na pobranie archiwum z kodem źródłowym.
+
+### 2. Rozpakowanie plików
+
+1. Odszukaj pobrane archiwum ZIP na komputerze.
+2. Kliknij je prawym przyciskiem myszy.
+3. Wybierz opcję **Wyodrębnij wszystko**.
+4. Wskaż lokalizację, w której ma znaleźć się folder projektu.
+
+### 3. Przygotowanie środowiska
+
+Do uruchomienia projektu potrzebne są:
+- System Windows.
+- Visual Studio z zainstalowanym obciążeniem **Programowanie aplikacji klasycznych .NET ( .NET desktop development )**.
+- Wersja .NET SDK zgodna z konfiguracją projektu.
+
+### 4. Uruchomienie aplikacji
+
+1. Otwórz rozpakowany folder projektu.
+2. Znajdź plik rozwiązania z rozszerzeniem `.sln`. Jeśli go nie ma, otwórz plik projektu `.csproj`.
+3. Otwórz go w Visual Studio.
+4. Poczekaj na załadowanie projektu i przywrócenie wymaganych zależności.
+5. Uruchom aplikację przyciskiem **Start** lub klawiszem `F5`.
+
+Po poprawnym zbudowaniu projektu powinno otworzyć się okno kalkulatora.
+
+### Ważne informacje
+
+- Pobranie archiwum ZIP nie oznacza pobrania gotowego programu — zawiera ono pliki źródłowe projektu.
+- Do uruchomienia aplikacji wymagane jest środowisko programistyczne obsługujące WPF.
+- Nie trzeba instalować Git ani klonować repozytorium, ponieważ projekt jest pobierany bezpośrednio jako archiwum ZIP.
+- Zaleca się pobieranie najnowszej wersji kodu dostępnej w głównej gałęzi repozytorium (`main`).
+
+## Autorzy
 
 Projekt został zrealizowany w ramach projektu szkolnego.
 
